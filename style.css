@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  line-height: 1.8;
+  color: #222;
+  background: #fff;
+}
+
+header h1 { font-size: 1.8rem; margin: 0; }
+header h1 a { color: #222; text-decoration: none; }
+.subtitle { color: #888; margin: 0.25rem 0 2rem; }
+
+main h2 { font-size: 1.25rem; border-bottom: 1px solid #eee; padding-bottom: 0.5rem; }
+
+.post-list { list-style: none; padding: 0; }
+.post-list li { padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0; }
+.post-list .date { color: #999; font-size: 0.9rem; margin-right: 1rem; }
+.post-list a { color: #2563eb; text-decoration: none; }
+.post-list a:hover { text-decoration: underline; }
+
+article .date { color: #999; font-size: 0.9rem; }
+
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #eee; color: #999; font-size: 0.85rem; }
+
+a { color: #2563eb; }
